@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Modul3pastel"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Warna utama -->
+        <item name="colorPrimary">#F8C8DC</item>
+        <item name="colorOnPrimary">#5A3545</item>
+
+        <!-- Warna sekunder -->
+        <item name="colorSecondary">#D8C9F0</item>
+        <item name="colorOnSecondary">#493B5C</item>
+
+        <!-- Warna latar belakang -->
+        <item name="colorSurface">#FFF9F5</item>
+        <item name="colorOnSurface">#5A4550</item>
+        <item name="android:colorBackground">#FFF9F5</item>
+
+        <!-- Warna system bar -->
+        <item name="android:statusBarColor">#FFF9F5</item>
+        <item name="android:navigationBarColor">#FFF9F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+    </style>
+
+    <style name="Theme.Modul3pastel"
+        parent="Base.Theme.Modul3pastel" />
+
+</resources>

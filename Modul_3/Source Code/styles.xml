@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="PinkText" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">#F8C8DC</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="PurpleText" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">#D8C9F0</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+</resources>
