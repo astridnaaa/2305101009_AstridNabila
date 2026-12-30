@@ -29,7 +29,9 @@ Repository ini dibuat sebagai dokumentasi pengerjaan praktikum selama satu semes
 | 08 | Web Service Android menggunakan Retrofit dan Node.js | Modul_8 |
 
 ## Struktur Repository
-Repository-2305101009_AstridNabila
+
+```text
+Repository-2305101009_AstridNabila/
 │
 ├── README.md
 │
@@ -67,6 +69,7 @@ Repository-2305101009_AstridNabila
     ├── Screenshots/
     ├── Source Code/
     └── Node API/
+```
 
 ## Teknologi yang Digunakan
 
