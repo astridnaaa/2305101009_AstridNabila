@@ -18,15 +18,15 @@ Repository ini dibuat sebagai dokumentasi pengerjaan praktikum selama satu semes
 ## Daftar Praktikum
 
 | Pertemuan | Topik | Source Code dan Screenshot |
-|---|---|---|
-| 01 | Pengenalan Android Studio dan Dasar Pemrograman Android | Modul_1 |
-| 02 | Layout Android (LinearLayout, RelativeLayout, GridView) | Modul_2 |
-| 03 | Styling dan Tema Aplikasi Android | [Modul_3 |
-| 04 | Activity Lifecycle dan Menu | Modul_4 |
-| 05 | Intent dan Perhitungan Luas Lingkaran | Modul_5 |
-| 06 | Fragment Android | Modul_6 |
-| 07 | Database SQLite dan CRUD |Modul_7 |
-| 08 | Web Service Android menggunakan Retrofit dan Node.js | Modul_8 |
+|:---:|---|---|
+| 01 | Pengenalan Android Studio dan Dasar Pemrograman Android | [Modul_1](./Modul_1/) |
+| 02 | Layout Android (LinearLayout, RelativeLayout, GridView) | [Modul_2](./Modul_2/) |
+| 03 | Styling dan Tema Aplikasi Android | [Modul_3](./Modul_3/) |
+| 04 | Activity Lifecycle dan Menu | [Modul_4](./Modul_4/) |
+| 05 | Intent dan Perhitungan Luas Lingkaran | [Modul_5](./Modul_5/) |
+| 06 | Fragment Android | [Modul_6](./Modul_6/) |
+| 07 | Database SQLite dan CRUD | [Modul_7](./Modul_7/) |
+| 08 | Web Service Android menggunakan Retrofit dan Node.js | [Modul_8](./Modul_8/) |
 
 ## Struktur Repository
 
